@@ -1,0 +1,6 @@
+[run]
+source = core, utils, commands
+omit = */tests/*, */__pycache__/*
+
+[report]
+show_missing = True
